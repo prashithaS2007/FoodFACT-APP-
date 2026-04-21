@@ -48,5 +48,5 @@ function App() {
     </div>
   );
 }
-
+<p>App ready 🚀</p>
 export default App;
